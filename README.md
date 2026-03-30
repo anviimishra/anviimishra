@@ -7,4 +7,4 @@ I'm a student at Johns Hopkins studying Computer Science and Cognitive Science.
 * 👯 I’m looking to collaborate on projects in Robotics, AI tools, and so much more.
 * 🚀 Latest project: [ADHD Voice Assistant](https://github.com/anviimishra/adhd-voice-assistant)
 * 📫 How to reach me: feel free to connect via GitHub or LinkedIn
-* ⚡ Fun fact: I love cats!
+* ⚡ Fun fact: I write [poetry](https://www.trouvaillereview.org/home/how-to-eat-literature-by-anvii-mishra) sometimes!
